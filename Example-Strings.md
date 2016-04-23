@@ -8,6 +8,11 @@
 %cC%%cP%%nC%%n%%cC%%cS%\c6: %mC%%m%
 ```
 
+**Default chat with customization parts and Slayer override**
+```
+%cC%%cP%%nC%%sC%%n%%cC%%cS%\c6: %mC%%m%
+```
+
 **IRC-esque chat**
 ```
 %tC%[%tH%:%tM%:%tS%] %cC%<%nC%%n%%cC%> %mC%%m%
